@@ -1,7 +1,7 @@
 FROM python:3.11-slim
 
 # Metadata GHCR
-LABEL org.opencontainers.image.source="https://github.com/lineaenfasis/project-api-python"
+LABEL org.opencontainers.image.source="https://github.com/juantabares19/project-api-python"
 
 ENV PYTHONDONTWRITEBYTECODE=1
 ENV PYTHONUNBUFFERED=1
